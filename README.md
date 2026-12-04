@@ -1,58 +1,36 @@
-<h1 align="center"> Hello, I'm Tothagata Bhattacharjee 👨‍💻 </h1>
+<h1 align="center">Tothagata Bhattacharjee</h1>
 
-<h3 align="center"> Full Stack Developer </h3> <br>
+<p align="center"><b>Full Stack Engineer</b> · Node.js · TypeScript · Python · React · AWS</p>
 
-<p align="center"> 
+<p align="center">
 <a href="https://www.linkedin.com/in/toth2000/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="https://discord.com/app"><img alt="Discord" src="https://img.shields.io/badge/-toth2000%239887-7289DA?style=for-the-badge&logo=discord&logoColor=white"/></a>
-<a href="https://devpost.com/tothagata-bhattacharjee"><img alt="DevPost" src="https://img.shields.io/badge/DevPost-003E54?style=for-the-badge&logo=devpost&logoColor=white">
-</a>
-<a href="mailto:tothagata.bhattacharjee@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="mailto:tothagata.bhattacharjee@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="https://medium.com/@toth2000"><img alt="Medium" src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white"></a>
 </p>
 
 ---
 
-### 👨‍💼 About Me
+I build backend-heavy products that deal with money, compliance and third-party integrations, and I like owning them end to end: design, implementation, production support.
 
-- **Working :** Web Development :computer: | Android App Development 📱| Full stack Development
-- **Education :** Completed B.Tech (Bachelor of Technology) in Computer Science and Engineering (2019-2023)
-- **Hobbies :** Gaming 🎮 | Movies 🎥 | TV shows 📺
-- **Pronouns :** He/Him/His :innocent:
+### What I work on
 
----
+- **Billing and payments** — built a SaaS billing and subscription system on Stripe (payment collection, trials, feature-locking) that bills 5,000+ paying customers.
+- **Telecom compliance** — own US carrier SMS registration (10DLC) and number porting, replacing manual review with automated pipelines; tech lead for messaging escalations.
+- **Migrations without downtime** — moved 500+ NLP intent-recognition apps from LUIS to Azure Conversational Language Understanding with zero runtime downtime, and led a JavaScript-to-TypeScript conversion across 7 production repos.
+- **Integrations** — sync pipelines for CRM data (HubSpot), real-time chat over WebSockets, E911 emergency calling in a VoIP platform.
 
-### My skills include
+### Tech I use
 
-<p align="left">
-	<img title="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-	<img title="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-	<img title="C" src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-	<img title="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"  />
-	<img title="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" />
-	<img title="MongoDB" src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-    <img title="ExpressJs" src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
-	<img title="ReactJs" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-    <img title="NodeJs" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-	<img title="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-	<img title="Android Studio" src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white"/>
-	<img title="Firebase" src="https://img.shields.io/badge/firebase-ffca28?style=for-the-badge&logo=firebase&logoColor=black"/>
-	<img title="SQL" src="https://img.shields.io/badge/SQL-1256C4?style=for-the-badge&logoColor=white"/>
-	<img title="REST" src="https://img.shields.io/badge/REST-BF55EC?style=for-the-badge&logoColor=white"/>
-	<img title="Redux" src="https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white"/>
-	<img title="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-	<img title="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-</p>
+**Languages:** TypeScript, JavaScript, Python, Java, SQL
+**Backend:** Node.js, Express, Django, Django REST Framework, REST APIs, WebSockets
+**Frontend:** React, React Native, Redux, Tailwind CSS
+**Data & queues:** PostgreSQL, MongoDB, DynamoDB, Redis, Kafka, AWS SQS, BullMQ
+**Cloud & tooling:** AWS (Lambda, API Gateway, S3, SQS, CloudFormation/SAM), Azure, Docker, GitHub Actions, Stripe
 
-### 📊 Profile stats
+### Currently exploring
 
-<!-- https://github.com/anuraghazra/github-readme-stats -->
-<a href="#">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=toth2000&layout=compact&hide=jupyter%20notebook&theme=outrun" />
-</a>
-<!-- https://github.com/anuraghazra/convoychat -->
-<a href="#" target="blank">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=toth2000&theme=synthwave&show_icons=true" />
-</a>
+Large-scale distributed systems design — consistency, queues and event-driven architectures, and how systems behave under failure.
 
+### Recognition
 
----
+Grand Finalist, Smart India Hackathon 2022 (Software Edition) · Tech Lead, Eco Alarmist Foundation (donation and COVID-19 resource portals)
