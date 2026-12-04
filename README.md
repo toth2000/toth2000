@@ -33,4 +33,4 @@ Large-scale distributed systems design — consistency, queues and event-driven 
 
 ### Recognition
 
-Grand Finalist, Smart India Hackathon 2022 (Software Edition) · Tech Lead, Eco Alarmist Foundation (donation and COVID-19 resource portals)
+Grand Finalist, Smart India Hackathon 2022 (Software Edition)
